@@ -109,7 +109,7 @@ Equirectangular (simple cylindrical) global maps are 2:1 and wrap directly onto 
 | Body | File(s) | Size (px) | Source / licence | Notes |
 |---|---|---|---|---|
 | Sun | [sunmap.jpg](textures/Sun/Sun/sunmap.jpg) | 1638×819 | Solar System Scope, CC BY 4.0 | Artistic granulation texture, not a measured map |
-| Mercury | [mercurymap.jpg](textures/Mercury/Mercury/mercurymap.jpg), [mercurynormal.jpg](textures/Mercury/Mercury/mercurynormal.jpg) | 1638×819 | Solar System Scope, CC BY 4.0 | Based on NASA MESSENGER imagery; includes a normal map for relief |
+| Mercury | [mercurymap.jpg](textures/Mercury/Mercury/mercurymap.jpg), [mercurynormal.jpg](textures/Mercury/Mercury/mercurynormal.jpg) | 1638×819 | Solar System Scope, CC BY 4.0 | Based on NASA imagery; includes a normal map for relief |
 | Uranus | [uranusmap.jpg](textures/Uranus/Uranus/uranusmap.jpg) | 1638×819 | Solar System Scope, CC BY 4.0 | Almost featureless — true to Uranus in visible light |
 | Saturn's rings | [saturnringcolortrans.png](textures/Saturn/Rings/saturnringcolortrans.png) | 1024×512, RGBA | Solar System Scope, CC BY 4.0 (rearranged by Qt) | Two ring discs with transparency; see `derived/saturn_ring_radial.png` for a standard strip |
 
