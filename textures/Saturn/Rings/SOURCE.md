@@ -1,0 +1,1 @@
+saturnringcolortrans.png — Solar System Scope (www.solarsystemscope.com/textures), CC BY 4.0, rearranged by the Qt project (github.com/qt/qt3d) into two ring discs with alpha. For a conventional inner-to-outer radial strip, see derived/saturn_ring_radial.png.

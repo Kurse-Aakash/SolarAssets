@@ -1,0 +1,1 @@
+mercurymap.jpg, mercurynormal.jpg — Solar System Scope (www.solarsystemscope.com/textures), CC BY 4.0, via the Qt 3D planets example (github.com/qt/qt3d). Based on NASA MESSENGER imagery. mercurynormal.jpg is a tangent-space normal map for surface relief.

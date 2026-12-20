@@ -4,7 +4,9 @@ Global maps and surface textures of solar-system bodies, for 3D rendering (Blend
 
 ## Source and licence
 
-Everything in `textures/` comes unchanged from **[NASA 3D Resources](https://github.com/nasa/NASA-3D-Resources)** (the `Images and Textures` collection), which NASA describes as free and without copyright. Many of the planet and moon maps there come from the JPL/Caltech planetary map database, some mosaicked by USGS. Credit NASA / JPL-Caltech / USGS when you use them, and do not imply NASA endorsement or use the NASA insignia.
+Almost everything in `textures/` comes unchanged from **[NASA 3D Resources](https://github.com/nasa/NASA-3D-Resources)** (the `Images and Textures` collection), which NASA describes as free and without copyright. Many of the planet and moon maps there come from the JPL/Caltech planetary map database, some mosaicked by USGS. Credit NASA / JPL-Caltech / USGS when you use them, and do not imply NASA endorsement or use the NASA insignia.
+
+The four gaps NASA 3D Resources does not cover — **the Sun, Mercury, Uranus (the planet) and Saturn's rings** — come from **[Solar System Scope](https://www.solarsystemscope.com/textures/)**, taken from the copy bundled with the [Qt 3D](https://github.com/qt/qt3d) planets example. These are **not public domain**: they are licensed **CC BY 4.0**, so any use must credit "Solar System Scope" (see `textures/LICENSE-SolarSystemScope-CC-BY-4.0.txt` and the `SOURCE.md` in each of those folders).
 
 Files in `derived/` are processed versions made for the Jupiter-system concept renders (see below).
 
@@ -102,9 +104,16 @@ Equirectangular (simple cylindrical) global maps are 2:1 and wrap directly onto 
 | Pluto | Charon | [Pluto - Charon.jpg](textures/Pluto/Charon/Pluto%20-%20Charon.jpg) | 720×360 | 0.3 |
 | Pluto | Charon | [Pluto - Charon.tif](textures/Pluto/Charon/Pluto%20-%20Charon.tif) | 720×360 | 0.8 |
 
-## Not in the NASA collection
+## Sources for the four gap-fills
 
-NASA 3D Resources has no maps of the **Sun, Mercury, Ceres, Vesta or other asteroids and comets**, and no Saturn ring texture. Good public-domain sources for those: USGS Astrogeology map catalogue (MESSENGER Mercury, Dawn Ceres/Vesta mosaics) and NASA SVS / SDO for the Sun.
+| Body | File(s) | Size (px) | Source / licence | Notes |
+|---|---|---|---|---|
+| Sun | [sunmap.jpg](textures/Sun/Sun/sunmap.jpg) | 1638×819 | Solar System Scope, CC BY 4.0 | Artistic granulation texture, not a measured map |
+| Mercury | [mercurymap.jpg](textures/Mercury/Mercury/mercurymap.jpg), [mercurynormal.jpg](textures/Mercury/Mercury/mercurynormal.jpg) | 1638×819 | Solar System Scope, CC BY 4.0 | Based on NASA MESSENGER imagery; includes a normal map for relief |
+| Uranus | [uranusmap.jpg](textures/Uranus/Uranus/uranusmap.jpg) | 1638×819 | Solar System Scope, CC BY 4.0 | Almost featureless — true to Uranus in visible light |
+| Saturn's rings | [saturnringcolortrans.png](textures/Saturn/Rings/saturnringcolortrans.png) | 1024×512, RGBA | Solar System Scope, CC BY 4.0 (rearranged by Qt) | Two ring discs with transparency; see `derived/saturn_ring_radial.png` for a standard strip |
+
+Public-domain, higher-resolution originals exist for Mercury from USGS Astrogeology (e.g. the MESSENGER MDIS global mosaics), but they are hundreds of MB to several GB. Still not covered by either source: Ceres, Vesta and other asteroids, and comets.
 
 ## derived/
 
@@ -112,6 +121,7 @@ NASA 3D Resources has no maps of the **Sun, Mercury, Ceres, Vesta or other aster
 |---|---|
 | `jupiter_map.png` | Voyager Jupiter map with its strong yellow cast reduced (~22% less saturation), local contrast equalised, upscaled to 2880×1440 |
 | `callisto_map.png` | Callisto map with the ~18% of the surface never imaged (white in the original) filled with the median terrain tone, tinted warm grey-brown |
+| `saturn_ring_radial.png` | Saturn's rings as a 1024×64 RGBA strip, inner edge (left, 48% of outer radius — matching the real D-ring/F-ring ratio) to outer edge (right); averaged around the ring from the Solar System Scope texture, CC BY 4.0 |
 | `callisto_gapmask.png` | Mask of those never-imaged areas (white = no data), feathered — use it to blend in procedural detail |
 
 Higher-resolution sources not included here: Cassini's Jupiter map (NASA/JPL [PIA07782](https://photojournal.jpl.nasa.gov/catalog/PIA07782), 3601×1801) and the USGS [Callisto Galileo/Voyager 1 km global mosaic](https://astrogeology.usgs.gov/search/map/callisto_galileo_voyager_global_mosaic_1km) (public domain).
